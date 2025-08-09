@@ -1,0 +1,25 @@
+💰 Monthly Income Report:
+month
+2025-04    23470.2
+2025-05     6136.0
+Freq: M, Name: total_amount, dtype: float64
+
+📅 Yearly Income Report:
+year
+2025    29606.2
+Name: total_amount, dtype: float64
+
+🏆 Top Customers:
+customer_name
+sujal            9156.8
+sujal hatakar    7080.0
+dhruv            7080.0
+Sujal Hatakar    6136.0
+sujal             153.4
+Name: total_amount, dtype: float64
+
+💳 Payment Method Usage:
+payment_method
+UPI     4
+Card    2
+Name: count, dtype: int64
